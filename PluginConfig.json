@@ -1,0 +1,14 @@
+{
+  "name": "Link2LastOpenPage",
+  "desc": "Create NOTE links that open the destination note at its current last page.",
+  "iconPath": "assets/icon.png",
+  "versionName": "0.3.21",
+  "versionCode": "24",
+  "pluginID": "kylg6pqxq3cj0zu4",
+  "pluginKey": "Link2LastOpenPage",
+  "jsMainPath": "index",
+  "uses-permissions": [
+    "plugin.permission.FILE:READ",
+    "plugin.permission.FILE:WRITE"
+  ]
+}

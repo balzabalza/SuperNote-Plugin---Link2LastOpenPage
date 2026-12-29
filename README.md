@@ -1,29 +1,97 @@
-# SuperNote Plugin - Link2LastOpenPage
-A plugin for Supernote devices, that makes link to the last open page of another Note, instead of a fixed page
+This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
------------
+# Getting Started
 
-Link2LastOpenPage is a plugin for the **Supernote** that lets you attach a link to a selected area of handwriting or content using the device's lasso selection.
+> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
 
-Choose a destination `.note` file from the plugin's built-in file browser and create the link. When the link is opened, the plugin's navigation logic is designed to take you to the destination note's ** last open page**, rather than relying on a page number stored when the link was created. This means the destination dynamically can change after the link has been made.
+## Step 1: Start Metro
 
-The destination picker runs inside the plugin interface so that choosing a file does not intentionally replace the active lasso selection.
+First, you will need to run **Metro**, the JavaScript build tool for React Native.
 
-## AI-assisted development
+To start the Metro dev server, run the following command from the root of your React Native project:
 
-This project has been **coded with the assistance of AI**. The source code and changes should be reviewed and tested by users and contributors; AI assistance does not imply that every feature has been independently verified on every device or firmware version.
+```sh
+# Using npm
+npm start
 
-## Feedback and contributions
+# OR using Yarn
+yarn start
+```
 
-Feedback, bug reports, ideas, and contributions are welcome. If you encounter a problem, please include:
+## Step 2: Build and run your app
 
-- Your Supernote device model and firmware version.
-- The plugin version.
-- The steps needed to reproduce the issue.
-- Any relevant diagnostic log or error message (remove personal information before sharing).
+With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
 
-Pull requests and suggestions for improvements are welcome. Please describe the change and, where possible, include details of how it was tested.
+### Android
 
-## Status
+```sh
+# Using npm
+npm run android
 
-The project is intended for Supernote devices that support its plugin runtime. Compatibility and behaviour should be verified on the target device and firmware. In particular, test link creation and navigation on your own notes before relying on it for important documents.
+# OR using Yarn
+yarn android
+```
+
+### iOS
+
+For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+
+The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+
+```sh
+bundle install
+```
+
+Then, and every time you update your native dependencies, run:
+
+```sh
+bundle exec pod install
+```
+
+For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+
+```sh
+# Using npm
+npm run ios
+
+# OR using Yarn
+yarn ios
+```
+
+If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+
+This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+
+## Step 3: Modify your app
+
+Now that you have successfully run the app, let's make changes!
+
+Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+
+When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+
+- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
+- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+
+## Congratulations! :tada:
+
+You've successfully run and modified your React Native App. :partying_face:
+
+### Now what?
+
+- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
+- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+
+# Troubleshooting
+
+If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+
+# Learn More
+
+To learn more about React Native, take a look at the following resources:
+
+- [React Native Website](https://reactnative.dev) - learn more about React Native.
+- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
+- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
+- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
+- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
